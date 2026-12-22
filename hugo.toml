@@ -1,5 +1,5 @@
 baseURL = "max-amb.com"
-languageCode = "en-gb"
+locale = "en-gb"
 title = "Max's blog"
 author = "Max Ambaum"
 enableRobotsTXT = true
