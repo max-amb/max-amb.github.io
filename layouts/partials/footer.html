@@ -21,6 +21,31 @@ window.MathJax = {
 @media (prefers-color-scheme: light) { 
   {{ partial "./css/syntax-light.css" . | safeCSS }} 
 }
+
+.footer-made-with {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.footer-made-with .human-badge img {
+  height: 1.9em;
+  width: auto;
+}
+
+.footer-made-with .badge-dark { display: none; }
+@media (prefers-color-scheme: dark) {
+  .footer-made-with .badge-light { display: none; }
+  .footer-made-with .badge-dark { display: block; }
+}
 </style>
 
-{{ if not (.Param "hideMadeWithLine") }}Made with <a href="https://github.com/janraasch/hugo-bearblog/">Hugo ʕ•ᴥ•ʔ Bear</a>{{ end }}
+<div class="footer-made-with">
+  {{ if not (.Param "hideMadeWithLine") }}<span>Made with <a href="https://github.com/janraasch/hugo-bearblog/">Hugo ʕ•ᴥ•ʔ Bear</a></span>{{ end }}
+  <a class="human-badge" href="https://notbyai.fyi">
+    <img class="badge-light" src="{{ "badges/written-by-a-human-light.svg" | relURL }}" alt="Written by a human, not by AI" width="131" height="42">
+    <img class="badge-dark" src="{{ "badges/written-by-a-human-dark.svg" | relURL }}" alt="Written by a human, not by AI" width="131" height="42">
+  </a>
+</div>
