@@ -1,4 +1,4 @@
-baseURL = "max-amb.com"
+baseURL = "https://max-amb.com/"
 locale = "en-gb"
 title = "Max's blog"
 author = "Max Ambaum"
@@ -39,3 +39,8 @@ theme = "hugo-bearblog"
   startLevel = 2
   endLevel = 6
   ordered = false
+
+[[menus.main]]
+  name = "~/subscribe/"
+  url = "mailto:max@max-amb.com?subject=Subscribe%21&body=Please%20email%20me%20when%20you%20post%20to%20tell%20me%20about%20it%2E%0A%28Feel%20free%20to%20change%20this%20message%20%28or%20the%20subject%29%2C%20I%20haven%27t%20got%20some%20automated%20thing%20set%20up%20%3A%29%29"
+  weight = 50
